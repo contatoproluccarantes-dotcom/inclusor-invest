@@ -1,0 +1,62 @@
+{
+  "name": "Portfolio",
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "draft"
+      ],
+      "default": "draft"
+    },
+    "total_invested": {
+      "type": "number"
+    },
+    "current_value": {
+      "type": "number"
+    },
+    "total_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": [
+        "baixo",
+        "medio",
+        "alto"
+      ]
+    },
+    "pcd_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "expected_return": {
+      "type": "string"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "asset_id": {
+            "type": "string"
+          },
+          "asset_name": {
+            "type": "string"
+          },
+          "allocation": {
+            "type": "number"
+          },
+          "justification": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "required": []
+}

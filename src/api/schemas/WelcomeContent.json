@@ -1,0 +1,34 @@
+{
+  "name": "WelcomeContent",
+  "type": "object",
+  "properties": {
+    "slide1_heading": {
+      "type": "string"
+    },
+    "slide1_body": {
+      "type": "string"
+    },
+    "slide1_image_url": {
+      "type": "string"
+    },
+    "slide2_heading": {
+      "type": "string"
+    },
+    "slide2_body": {
+      "type": "string"
+    },
+    "slide2_image_url": {
+      "type": "string"
+    },
+    "slide3_heading": {
+      "type": "string"
+    },
+    "slide3_body": {
+      "type": "string"
+    },
+    "slide3_image_url": {
+      "type": "string"
+    }
+  },
+  "required": []
+}

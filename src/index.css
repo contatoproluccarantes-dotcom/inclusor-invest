@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Figtree:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 212 32% 97%;
+    --foreground: 204 9% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 204 9% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 204 9% 11%;
+    --primary: 212 100% 37%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 262 61% 52%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 210 19% 96%;
+    --muted-foreground: 224 12% 29%;
+    --accent: 210 19% 96%;
+    --accent-foreground: 204 9% 11%;
+    --destructive: 0 72% 42%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 228 20% 80%;
+    --input: 210 19% 96%;
+    --ring: 212 100% 37%;
+    --radius: 1.25rem;
+    --font-heading: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 204 9% 11%;
+    --sidebar-primary: 212 100% 37%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 19% 96%;
+    --sidebar-accent-foreground: 204 9% 11%;
+    --sidebar-border: 228 20% 80%;
+    --sidebar-ring: 212 100% 37%;
+    --chart-1: 212 100% 37%;
+    --chart-2: 262 61% 52%;
+    --chart-3: 210 100% 56%;
+    --chart-4: 262 100% 67%;
+    --chart-5: 228 20% 80%;
+    --m-bg: #f7f9fb;
+    --m-card: #ffffff;
+    --m-green: #0058be;
+    --m-green-light: #d8e2ff;
+    --m-purple: #6b38d4;
+    --m-purple-light: #e9ddff;
+    --m-text: #191c1e;
+    --m-text-muted: #424754;
+    --m-input: #f2f4f6;
+    --m-nav: #ffffff;
+    --m-border: #c2c6d6;
+    --m-gray-dark: #424754;
+    --on-accent: #ffffff;
+    --accent-blue: #3B82F6;
+    --accent-purple: #8B5CF6;
+  }
+
+  .dark {
+    --background: 204 6% 7%;
+    --foreground: 204 9% 89%;
+    --card: 205 8% 12%;
+    --card-foreground: 204 9% 89%;
+    --popover: 205 8% 12%;
+    --popover-foreground: 204 9% 89%;
+    --primary: 264 81% 86%;
+    --primary-foreground: 262 43% 25%;
+    --secondary: 218 100% 74%;
+    --secondary-foreground: 218 100% 20%;
+    --muted: 204 6% 16%;
+    --muted-foreground: 278 10% 79%;
+    --accent: 204 6% 16%;
+    --accent-foreground: 204 9% 89%;
+    --destructive: 0 63% 42%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 266 6% 29%;
+    --input: 204 6% 16%;
+    --ring: 264 81% 86%;
+    --sidebar-background: 205 8% 12%;
+    --sidebar-foreground: 204 9% 89%;
+    --sidebar-primary: 264 81% 86%;
+    --sidebar-primary-foreground: 262 43% 25%;
+    --sidebar-accent: 204 6% 16%;
+    --sidebar-accent-foreground: 204 9% 89%;
+    --sidebar-border: 266 6% 29%;
+    --sidebar-ring: 264 81% 86%;
+    --chart-1: 264 81% 86%;
+    --chart-2: 218 100% 74%;
+    --chart-3: 280 100% 70%;
+    --chart-4: 200 100% 60%;
+    --chart-5: 266 6% 29%;
+    --m-bg: #101415;
+    --m-card: #1d2022;
+    --m-green: #d4bcf8;
+    --m-green-light: #1e0a3c;
+    --m-purple: #adc6ff;
+    --m-purple-light: #0566d9;
+    --m-text: #e0e3e5;
+    --m-text-muted: #cbc4cf;
+    --m-input: #272a2c;
+    --m-nav: #191c1e;
+    --m-border: #49454e;
+    --m-gray-dark: #958e99;
+    --on-accent: #392758;
+    --accent-blue: #3B82F6;
+    --accent-purple: #A855F7;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html,
+  body {
+    overscroll-behavior: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+
+  /* Allow text selection in content areas */
+  p,
+  span,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  li,
+  td,
+  th,
+  label,
+  input,
+  textarea,
+  [contenteditable] {
+    user-select: text;
+    -webkit-user-select: text;
+  }
+
+  /* Prevent text selection on interactive layout/nav elements */
+  button,
+  a,
+  nav,
+  header,
+  .no-select {
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+@layer utilities {
+  .safe-top {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .safe-top-mt {
+    margin-top: env(safe-area-inset-top, 0px);
+  }
+  .safe-bottom-mb {
+    margin-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .no-overscroll {
+    overscroll-behavior: none;
+  }
+}

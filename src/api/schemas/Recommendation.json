@@ -1,0 +1,63 @@
+{
+  "name": "Recommendation",
+  "type": "object",
+  "properties": {
+    "asset_id": {
+      "type": "string"
+    },
+    "asset_name": {
+      "type": "string"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "alta",
+        "media",
+        "baixa"
+      ],
+      "default": "media"
+    },
+    "score_pcd": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "evidence_grade": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "suitability_match": {
+      "type": "boolean"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "dismissed",
+        "applied"
+      ],
+      "default": "active"
+    },
+    "confidence_level": {
+      "type": "string",
+      "enum": [
+        "verificada",
+        "estimada",
+        "projetada",
+        "insuficiente"
+      ]
+    }
+  },
+  "required": [
+    "asset_name"
+  ]
+}

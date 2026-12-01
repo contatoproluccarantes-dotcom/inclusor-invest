@@ -1,0 +1,23 @@
+{
+  "name": "History",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": [
+        "perfil",
+        "carteira"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "reason": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "type",
+    "description"
+  ]
+}

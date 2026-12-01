@@ -1,0 +1,57 @@
+{
+  "name": "SuperAgentPayload",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "model_version": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "superagent_impact",
+        "pcd_engine",
+        "data_sync",
+        "manual"
+      ]
+    },
+    "payload_data": {
+      "type": "object"
+    },
+    "previous_payload_id": {
+      "type": "string"
+    },
+    "differences": {
+      "type": "object"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "received",
+        "validated",
+        "applied",
+        "error"
+      ],
+      "default": "received"
+    },
+    "confidence_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "metrics": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "user_id",
+    "version",
+    "source",
+    "payload_data"
+  ]
+}

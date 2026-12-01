@@ -1,0 +1,234 @@
+{
+  "name": "Asset",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "renda_fixa",
+        "renda_variavel",
+        "fundos",
+        "fiis",
+        "etfs",
+        "tematicos"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "simple_description": {
+      "type": "string"
+    },
+    "issuer": {
+      "type": "string"
+    },
+    "score_financial": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "score_pcd": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "evidence_grade": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    "final_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "classification": {
+      "type": "string",
+      "enum": [
+        "verde",
+        "amarela",
+        "vermelha"
+      ],
+      "default": "amarela"
+    },
+    "inclusion_bullets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "estimated_annual_return": {
+      "type": "number"
+    },
+    "recommendation": {
+      "type": "string",
+      "enum": [
+        "recomendada_prioridade",
+        "recomendado_cautela",
+        "nao_recomendado"
+      ]
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": [
+        "baixo",
+        "medio",
+        "alto"
+      ]
+    },
+    "expected_return": {
+      "type": "string"
+    },
+    "minimum_investment": {
+      "type": "number"
+    },
+    "pcd_lideranca": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "pcd_emprego": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "pcd_acessibilidade": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "pcd_produtos": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "pcd_transparencia": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "pcd_impacto": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "inclusivity_explanation": {
+      "type": "string"
+    },
+    "non_inclusive_reasons": {
+      "type": "string"
+    },
+    "pcd_impact_estimate": {
+      "type": "string"
+    },
+    "damages_avoided": {
+      "type": "string"
+    },
+    "score_empregabilidade_pcd": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "score_acessibilidade_digital": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "score_acoes_sustentaveis": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "score_transparencia_inclusao": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "score_impacto_comunidade": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "ods_goals": {
+      "type": "string"
+    },
+    "detailed_criteria": {
+      "type": "string"
+    },
+    "contribution_percentage": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "impact_per_1000": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "jobs_supported_per_1000": {
+      "type": "number"
+    },
+    "companies_inclusive_supported": {
+      "type": "number"
+    },
+    "people_impacted_per_1000": {
+      "type": "number"
+    },
+    "fator_inclusao": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "fator_evidencia": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "fator_persistencia": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "fator_alcance": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "confidence_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "metric_status": {
+      "type": "string",
+      "enum": [
+        "verificado",
+        "estimado",
+        "projetado",
+        "insuficiente"
+      ]
+    },
+    "impact_reference": {
+      "type": "string"
+    },
+    "methodology_version": {
+      "type": "string"
+    },
+    "last_impact_update": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "name",
+    "type"
+  ]
+}

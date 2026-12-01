@@ -1,0 +1,110 @@
+{
+  "name": "InvestorProfile",
+  "type": "object",
+  "properties": {
+    "photo_url": {
+      "type": "string"
+    },
+    "first_name": {
+      "type": "string"
+    },
+    "last_name": {
+      "type": "string"
+    },
+    "age": {
+      "type": "number"
+    },
+    "has_emergency_reserve": {
+      "type": "boolean"
+    },
+    "currently_invests": {
+      "type": "boolean"
+    },
+    "objective": {
+      "type": "string"
+    },
+    "timeline": {
+      "type": "string"
+    },
+    "risk_tolerance": {
+      "type": "string"
+    },
+    "liquidity_need": {
+      "type": "string"
+    },
+    "contribution_capacity": {
+      "type": "string"
+    },
+    "pcd_priority": {
+      "type": "string"
+    },
+    "knowledge_level": {
+      "type": "string"
+    },
+    "response_style": {
+      "type": "string"
+    },
+    "onboarding_complete": {
+      "type": "boolean",
+      "default": false
+    },
+    "motivation": {
+      "type": "string"
+    },
+    "causes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "family_pcd_context": {
+      "type": "string"
+    },
+    "protection_goal": {
+      "type": "string"
+    },
+    "sustainability_interest": {
+      "type": "string"
+    },
+    "ods_priorities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "impact_vs_return": {
+      "type": "string"
+    },
+    "income_type": {
+      "type": "string"
+    },
+    "has_dependents": {
+      "type": "boolean"
+    },
+    "special_care_expenses": {
+      "type": "boolean"
+    },
+    "emergency_reserve_months": {
+      "type": "string"
+    },
+    "liquidity_timeline": {
+      "type": "string"
+    },
+    "portfolio_goal": {
+      "type": "string"
+    },
+    "cause_vs_sustainability": {
+      "type": "string"
+    },
+    "liquidity_vs_cause": {
+      "type": "string"
+    },
+    "conservative_vs_mixed": {
+      "type": "string"
+    },
+    "recommendation_view": {
+      "type": "string"
+    }
+  },
+  "required": []
+}
